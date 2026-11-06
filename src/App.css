@@ -1,0 +1,106 @@
+.ide {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: system-ui, sans-serif;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #ddd;
+  background: #1e1e1e;
+  color: #eee;
+}
+
+header h1 {
+  font-size: 1rem;
+  margin: 0;
+}
+
+header button {
+  background: #0e639c;
+  color: #fff;
+  border: none;
+  padding: 0.35rem 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.workspace {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 180px 1fr 1fr;
+  min-height: 0;
+}
+
+.tree {
+  border-right: 1px solid #ddd;
+  padding: 0.5rem;
+  overflow: auto;
+  background: #f5f5f5;
+}
+
+.tree h2,
+.preview-pane h2 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #666;
+  margin: 0.25rem 0 0.5rem;
+}
+
+.tree ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tree button {
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  padding: 0.35rem 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: ui-monospace, monospace;
+  font-size: 0.85rem;
+}
+
+.tree button.active {
+  background: #0e639c;
+  color: #fff;
+}
+
+.editor-pane {
+  min-height: 0;
+  border-right: 1px solid #ddd;
+}
+
+.preview-pane {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 0.5rem;
+}
+
+.preview-pane iframe {
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+}
+
+@media (max-width: 900px) {
+  .workspace {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr 1fr;
+  }
+}
